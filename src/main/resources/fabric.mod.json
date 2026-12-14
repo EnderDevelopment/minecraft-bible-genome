@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "biblemod",
+  "version": "1.0.0",
+  "name": "Bible Mod",
+  "description": "Read the Holy Bible in Minecraft: all 66 books, each as a section with a verse, in one written book.",
+  "authors": ["EnderDevelopment"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.biblemod.BibleMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3"
+  }
+}
